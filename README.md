@@ -51,3 +51,11 @@ Papers are grouped into chapters; each entry uses its full original title. The d
 - [图算法与组合问题](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/04-%E5%9B%BE%E7%AE%97%E6%B3%95%E4%B8%8E%E7%BB%84%E5%90%88%E9%97%AE%E9%A2%98.md>)（15）
 - [计算效率与资源分配](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/05-%E8%AE%A1%E7%AE%97%E6%95%88%E7%8E%87%E4%B8%8E%E8%B5%84%E6%BA%90%E5%88%86%E9%85%8D.md>)（16）
 - [算法理论的交叉应用](<%E8%AE%BA%E6%96%87%E8%A7%A3%E8%AF%BB/06-%E7%AE%97%E6%B3%95%E7%90%86%E8%AE%BA%E7%9A%84%E4%BA%A4%E5%8F%89%E5%BA%94%E7%94%A8.md>)（84）
+
+## Export references
+
+Create a UTF-8 RIS file from selected paper IDs in reading order. Omit the IDs to export the entire catalog. Each record includes its title, source link and research domains. The catalog year and evidence level are saved as a note.
+
+```sh
+python export_ris.py P004 P008 --output reading.ris
+```
